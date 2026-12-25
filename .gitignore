@@ -1,0 +1,16 @@
+# environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# downloaded by setup.sh
+Depth-Anything-V2/
+*.pt
+*.pth
+
+# videos
+output/*
+!output/.gitkeep
+test_videos/
